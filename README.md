@@ -4,12 +4,6 @@ Evenlight is a macOS app designed to balance the brightness of your windows inte
 
 It's native, smart, and customizable. Once launched, it takes a back seat and quietly optimizes your screen's contrast and brightness - without ever interrupting your flow.
 
-## Install
-
-### DMG
-
-Download the DMG from [here](https://github.com/thedenizozcan/evenlight-releases/releases).
-
 ## Requirements
 
 Evenlight requires macOS 14.0 or later
