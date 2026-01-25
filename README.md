@@ -2,7 +2,7 @@
 
 Evenlight is a macOS app designed to balance the brightness of your windows intelligently, protecting your eyes and helping you maintain focus.
 
-It's native, smart, and customizable. Once launched, it takes a back seat and quietly optimizes your screen's contrast and brightness - without ever interrupting your flow.
+It's native, smart, and customizable. Once launched, it takes a back seat and quietly balances the brightness of your windows, without ever interrupting your flow.
 
 ## Requirements
 
